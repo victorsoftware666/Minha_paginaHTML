@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    .nome{
+color: rgb(0, 0, 0);
+background-color: rgba(31, 232, 35, 0.492);
+    }
+    body{
+        background-color: rgba(19, 218, 224, 0.592);
+        
+        }
+        text-align: center;
+        
+    }
+}
